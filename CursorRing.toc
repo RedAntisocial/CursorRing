@@ -1,8 +1,8 @@
-## Interface: 16001, 120105
+## Interface: 16001, 120105, 120107
 ## Title: Cursor Ring
-## Notes: Puts a persistent class-coloured or preference-coloured ring and cast-ring around your mouse cursor.
+## Notes: Puts a configurable class-coloured or preference-coloured ring and cast-ring around your mouse cursor.
 ## Author: Periago - Dalaran
-## Version: 1.7.0
+## Version: 1.7.1
 ## Category: User Interface
 ## Category-deDE: Benutzerinterface
 ## Category-esES: Interfaz de usuario
